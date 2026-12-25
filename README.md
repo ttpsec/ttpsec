@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ttpsec.png?size=400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/logo-ttpsec-light.png" />
   <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/logo-ttpsec.png" width="180" alt="Logo TTPSEC" />
 </picture>
 
@@ -96,13 +96,12 @@
 
 </div>
 
-| Plataforma | Qué hace | Estado |
+| Plataforma | Qué hace | Acceso |
 |:--|:--|:--|
-| 🤖 **[HIVE-AI](https://honeypot.ttpsec.cl)** | Honeypot multiservicio para APIs de IA generativa, con mapa de ataques en vivo | <img src="https://img.shields.io/website?url=https%3A%2F%2Fhoneypot.ttpsec.cl&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
-| 🏭 **[HIVE-OT](https://honeyindustrial.ttpsec.cl/livemap)** | Honeypot industrial OT/ICS, con mapa de ataques en vivo | <img src="https://img.shields.io/website?url=https%3A%2F%2Fhoneyindustrial.ttpsec.cl%2Flivemap&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
-| 🐘 **[HoneyPHP](https://honeyphp.ttpsec.cl)** | Honeypot que detecta ataques contra PHP | <img src="https://img.shields.io/website?url=https%3A%2F%2Fhoneyphp.ttpsec.cl&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
-| 📡 **[OTAnalyzer](https://otanalyzer.com)** | Análisis de capturas PCAP de redes OT / ICS | <img src="https://img.shields.io/website?url=https%3A%2F%2Fotanalyzer.com&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
-| 📊 **[GAP Tool](https://gap.ttpsec.cl)** | Evaluación de brechas: Ley 21.663, datos personales, ISO 27001, 27002 y 42001 | <img src="https://img.shields.io/website?url=https%3A%2F%2Fgap.ttpsec.cl&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
+| 🤖 **[HIVE-AI](https://honeypot.ttpsec.cl:4443/livemap)** | Honeypot multiservicio para APIs de IA generativa, con mapa de ataques en vivo | Mapa en vivo |
+| 🏭 **[HIVE-OT](https://honeyindustrial.ttpsec.cl/livemap)** | Honeypot industrial OT/ICS, con mapa de ataques en vivo | Mapa en vivo |
+| 📡 **[OTAnalyzer](https://otanalyzer.com)** | Análisis de capturas PCAP de redes OT / ICS | Web |
+| 📊 **[GAP Tool](https://gap.ttpsec.cl)** | Evaluación de brechas: Ley 21.663, datos personales, ISO 27001, 27002 y 42001 | Web |
 | 🩹 **[CVE Patch Pipeline](https://github.com/ttpsec/cve-patch-pipeline)** | Skill de Claude Code: parchado en 9 fases con autorización humana obligatoria | <img src="https://img.shields.io/github/stars/ttpsec/cve-patch-pipeline?style=flat-square&color=1a73e8" alt="stars" /> |
 | 💬 **[JulIA](https://github.com/ttpsec/julia-hermes-bot)** | Bot de comunidad y moderación para WhatsApp | <img src="https://img.shields.io/github/stars/ttpsec/julia-hermes-bot?style=flat-square&color=1a73e8" alt="stars" /> |
 
@@ -113,9 +112,9 @@
 
 </div>
 
-- **HIVE-AI**: honeypot multiservicio para APIs de IA generativa. Aceptado en *International Journal of Information Security* (2026).
+- **HIVE-AI**: honeypot multiservicio para APIs de IA generativa. [*International Journal of Information Security* (2026)](https://doi.org/10.1007/s10207-026-01307-0).
 - **HIVE-OT**: honeypot industrial para redes OT/ICS. Artículo aceptado (2026).
-- **Línea activa**: seguridad de LLM y de IA agéntica en [TTPSEC.AI](https://www.ttpsec.com).
+- **Línea activa**: seguridad de LLM y de IA agéntica en [TTPSEC.AI](https://ttpsec.ai/).
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
@@ -130,7 +129,7 @@
 - [En OT lo más importante es la disponibilidad. ¿Y el safety? Análisis de un fenómeno mal entendido](https://blog.ttpsec.com/blog/disponibilidad-safety-ciberseguridad-ot-fenomeno/) · 14/07/2026
 <!-- BLOG-POST-LIST:END -->
 
-También en el [Blog del CAIO](https://blogdelcaio.ttpsec.com/).
+También: [Blog del CAIO](https://blogdelcaio.ttpsec.com/) · [PurpleTeam Academy by TTPSEC](https://purpleteamacademy.cl/)
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
