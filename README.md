@@ -1,45 +1,34 @@
-<!-- ╔══════════════════════════════════════════════════════════════════╗ -->
-<!-- ║              TTPSEC · GITHUB PROFILE  ·  [ CLASSIFIED ]            ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════╝ -->
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/logo-ttpsec.png" width="200" alt="TTPSEC" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ttpsec.png?size=400" />
+  <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/logo-ttpsec.png" width="180" alt="Logo TTPSEC" />
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,40:00f5d4,75:1a73e8,100:7b2ff7&height=210&section=header&text=TTPSEC&fontColor=ffffff&fontSize=88&fontAlignY=40&desc=Tactics%20%C2%B7%20Techniques%20%C2%B7%20Procedures&descSize=22&descAlignY=64&animation=fadeIn" width="100%" alt="TTPSEC" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/hero-light.svg" />
+  <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/hero.svg" width="100%" alt="TTPSEC: Tactics, Techniques, Procedures" />
+</picture>
 
-<a href="https://www.ttpsec.cl">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&width=820&height=60&lines=root%40ttpsec%3A~%23+whoami;%3E+Offensive+%26+Defensive+Security+Operators;%3E+Red+Team+%C2%B7+OT%2FICS+%C2%B7+Ley+21.663;%3E+Defendemos+lo+que+otros+no+ven." alt="typing" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ttpsec&style=for-the-badge&color=00f5d4&label=ACCESOS)
-[![Web](https://img.shields.io/badge/_-ttpsec.cl-1a73e8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ttpsec.cl)
-[![Mail](https://img.shields.io/badge/_-contacto@ttpsec.com-7b2ff7?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:contacto@ttpsec.com)
-![Chile](https://img.shields.io/badge/_-Santiago,_Chile-0a0a0f?style=for-the-badge&logo=mapbox&logoColor=00f5d4)
+[![Web](https://img.shields.io/badge/web-ttpsec.com-1a73e8?style=for-the-badge)](https://www.ttpsec.com)
+[![Agenda](https://img.shields.io/badge/agendar-reunión-00b8a0?style=for-the-badge)](https://www.ttpsec.com/agenda)
+[![Blog](https://img.shields.io/badge/blog-ttpsec.com-7b2ff7?style=for-the-badge)](https://blog.ttpsec.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--2349--9942-a6ce39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-2349-9942)
 
 </div>
 
 ```console
 ┌─[ttpsec@chile]─[~/operations]
-└──╼ $ whoami
+└──╼ $ cat about.txt
 
-   ████████╗████████╗██████╗ ███████╗███████╗ ██████╗
-   ╚══██╔══╝╚══██╔══╝██╔══██╗██╔════╝██╔════╝██╔════╝
-      ██║      ██║   ██████╔╝███████╗█████╗  ██║
-      ██║      ██║   ██╔═══╝ ╚════██║██╔══╝  ██║
-      ██║      ██║   ██║     ███████║███████╗╚██████╗
-      ╚═╝      ╚═╝   ╚═╝     ╚══════╝╚══════╝ ╚═════╝
-
-   > Empresa chilena de ciberseguridad.
-   > Pensamos como el atacante para defender como nadie.
-   > [ STATUS ]  ████████████████████  100%  OPERATIONAL
+   > Consultora chilena de ciberseguridad y privacidad de datos, desde 2022
+   > Red Team · Blue Team · OT/ICS · GRC · Seguridad de IA
+   > Investigamos, construimos y publicamos: honeypots, herramientas y papers
+   > Pensamos como el atacante para defender como nadie
 ```
 
 <div align="center">
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
 
 # ⚡ ARSENAL
 
@@ -49,23 +38,25 @@
   <tr>
     <td width="50%" valign="top">
 
-### 🔴 `OFFENSIVE`
+### 🔴 OFFENSIVE
 ```diff
 + Red Team & Ethical Hacking
 + Pentesting de apps e infraestructura
 + Simulación de adversarios (MITRE ATT&CK)
 + Análisis de superficie de ataque
++ Ingeniería social & phishing controlado
 ```
 
   </td>
     <td width="50%" valign="top">
 
-### 🔵 `DEFENSIVE`
+### 🔵 DEFENSIVE
 ```diff
-+ Seguridad OT / ICS industrial
++ Seguridad OT / ICS (IEC 62443, NERC CIP)
 + Gestión de vulnerabilidades (CVE)
 + Hardening & arquitectura segura
-+ Awareness & TTPSEC Academy
++ Implementación de Wazuh
++ Concientización & PurpleTeam Academy
 ```
 
   </td>
@@ -73,21 +64,25 @@
   <tr>
     <td width="50%" valign="top">
 
-### 📜 `COMPLIANCE`
+### 📜 COMPLIANCE
 ```diff
-+ Ley 21.663 — Ley Marco de Ciberseguridad
-+ Gap Assessment & evaluación de madurez
-+ Hoja de ruta y diagnóstico
++ Ley 21.663: Ley Marco de Ciberseguridad
++ Ley 21.719: Protección de Datos Personales
++ Implementación ISO/IEC 27001
++ Diagnóstico GAP & hoja de ruta
++ CISO Profesional (CISO as a Service)
 ```
 
   </td>
     <td width="50%" valign="top">
 
-### 🤖 `INNOVATION`
+### 🤖 AI SECURITY
 ```diff
++ Gobierno de IA (ISO/IEC 42001)
++ Honeypots para APIs de IA generativa
++ Investigación en seguridad de LLM y agentes
++ Desarrollo de software con IA
 + Herramientas propias & automatización
-+ IA aplicada a seguridad
-+ Plataformas SaaS de diagnóstico
 ```
 
   </td>
@@ -95,60 +90,100 @@
 </table>
 
 <div align="center">
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
 
 # 🎯 OPERACIONES ACTIVAS
 
 </div>
 
-<table>
-  <tr>
-    <td align="center" width="20%">🌐<br/><b><a href="https://www.ttpsec.cl">ttpsec.cl</a></b></td>
-    <td>Sitio corporativo · <code>Next.js 15 + Cloudflare Pages</code></td>
-  </tr>
-  <tr>
-    <td align="center">🏭<br/><b><a href="https://otanalyzer.com">OTAnalyzer</a></b></td>
-    <td>Análisis de seguridad para entornos <code>OT / ICS</code></td>
-  </tr>
-  <tr>
-    <td align="center">📊<br/><b><a href="https://gap.ttpsec.cl">GAP Tool</a></b></td>
-    <td>Evaluación de brechas y madurez en ciberseguridad</td>
-  </tr>
-  <tr>
-    <td align="center">🩹<br/><b><a href="https://github.com/ttpsec/cve-patch-pipeline">CVE Pipeline</a></b></td>
-    <td>Pipeline orquestado de remediación de <code>CVEs</code></td>
-  </tr>
-  <tr>
-    <td align="center">✍️<br/><b><a href="https://blog.ttpsec.cl">Blog</a></b></td>
-    <td>Divulgación y research de ciberseguridad</td>
-  </tr>
-</table>
+| Plataforma | Qué hace | Estado |
+|:--|:--|:--|
+| 🤖 **[HIVE-AI](https://honeypot.ttpsec.cl)** | Honeypot multiservicio para APIs de IA generativa, con mapa de ataques en vivo | <img src="https://img.shields.io/website?url=https%3A%2F%2Fhoneypot.ttpsec.cl&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
+| 🏭 **[HIVE-OT](https://honeyindustrial.ttpsec.cl/livemap)** | Honeypot industrial OT/ICS, con mapa de ataques en vivo | <img src="https://img.shields.io/website?url=https%3A%2F%2Fhoneyindustrial.ttpsec.cl%2Flivemap&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
+| 🐘 **[HoneyPHP](https://honeyphp.ttpsec.cl)** | Honeypot que detecta ataques contra PHP | <img src="https://img.shields.io/website?url=https%3A%2F%2Fhoneyphp.ttpsec.cl&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
+| 📡 **[OTAnalyzer](https://otanalyzer.com)** | Análisis de capturas PCAP de redes OT / ICS | <img src="https://img.shields.io/website?url=https%3A%2F%2Fotanalyzer.com&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
+| 📊 **[GAP Tool](https://gap.ttpsec.cl)** | Evaluación de brechas: Ley 21.663, datos personales, ISO 27001, 27002 y 42001 | <img src="https://img.shields.io/website?url=https%3A%2F%2Fgap.ttpsec.cl&up_message=LIVE&down_message=DOWN&up_color=00b8a0&down_color=ff5f57&style=flat-square&label=" alt="estado" /> |
+| 🩹 **[CVE Patch Pipeline](https://github.com/ttpsec/cve-patch-pipeline)** | Skill de Claude Code: parchado en 9 fases con autorización humana obligatoria | <img src="https://img.shields.io/github/stars/ttpsec/cve-patch-pipeline?style=flat-square&color=1a73e8" alt="stars" /> |
+| 💬 **[JulIA](https://github.com/ttpsec/julia-hermes-bot)** | Bot de comunidad y moderación para WhatsApp | <img src="https://img.shields.io/github/stars/ttpsec/julia-hermes-bot?style=flat-square&color=1a73e8" alt="stars" /> |
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+# 🔬 RESEARCH
+
+</div>
+
+- **HIVE-AI**: honeypot multiservicio para APIs de IA generativa. Aceptado en *International Journal of Information Security* (2026).
+- **HIVE-OT**: honeypot industrial para redes OT/ICS. Artículo aceptado (2026).
+- **Línea activa**: seguridad de LLM y de IA agéntica en [TTPSEC.AI](https://www.ttpsec.com).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
+
+# 📰 ÚLTIMO EN EL BLOG
+
+</div>
+
+<!-- BLOG-POST-LIST:START -->
+- [OWASP OT Top 10 (2025): diez riesgos, ninguna CVE](https://blog.ttpsec.com/blog/owasp-ot-top-10-2025-diez-riesgos-ninguna-cve/) · 06/12/2026
+- [¿Por qué existe el arquitecto de ciberseguridad? Y qué debería saber realmente](https://blog.ttpsec.com/blog/por-que-existe-arquitecto-ciberseguridad-que-debe-saber/) · 15/07/2026
+- [En OT lo más importante es la disponibilidad. ¿Y el safety? Análisis de un fenómeno mal entendido](https://blog.ttpsec.com/blog/disponibilidad-safety-ciberseguridad-ot-fenomeno/) · 14/07/2026
+<!-- BLOG-POST-LIST:END -->
+
+También en el [Blog del CAIO](https://blogdelcaio.ttpsec.com/).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
 
 # 🧰 STACK
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,python,cloudflare,linux,docker,bash,nodejs,git,vercel&theme=dark&perline=12" alt="stack" />
-</a>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,python,cloudflare,linux,docker,bash,nodejs,git,vercel&theme=dark&perline=12" alt="Stack" />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttpsec/ttpsec/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/output/github-snake-dark.svg" width="100%" alt="Contribuciones de TTPSEC" />
+</picture>
+
+</div>
+
+<details>
+<summary><b>🇬🇧 English</b></summary>
+<br/>
+
+**TTPSEC** is a Chilean cybersecurity and data-privacy consultancy, founded in 2022 and led by Sebastián Vargas Yáñez.
+
+- **Offensive:** red teaming, ethical hacking, adversary simulation, controlled phishing
+- **Defensive:** OT/ICS security, vulnerability management, hardening, Wazuh deployment
+- **Compliance:** Chilean Laws 21.663 and 21.719, ISO/IEC 27001, gap assessments, CISO as a Service
+- **AI security:** AI governance (ISO/IEC 42001), honeypots for generative-AI APIs, LLM and agent security research
+
+[www.ttpsec.com](https://www.ttpsec.com) · [contacto@ttpsec.com](mailto:contacto@ttpsec.com)
+
+</details>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/divider.svg" width="100%" alt="" />
 
 # 📡 INICIAR CONTACTO
 
-¿Tu organización necesita evaluar su seguridad o cumplir con la **Ley 21.663**?
+¿Tu organización necesita evaluar su seguridad, cumplir con la **Ley 21.663** o proteger su entorno **OT** e **IA**?
 
-[![Agenda](https://img.shields.io/badge/📅_AGENDAR_REUNIÓN-00f5d4?style=for-the-badge&logoColor=black)](https://www.ttpsec.cl/agenda)
-[![Web](https://img.shields.io/badge/🌐_WWW.TTPSEC.CL-1a73e8?style=for-the-badge)](https://www.ttpsec.cl)
-[![Mail](https://img.shields.io/badge/✉️_ESCRÍBENOS-7b2ff7?style=for-the-badge)](mailto:contacto@ttpsec.com)
+</div>
 
-<br/>
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,25:1a73e8,60:00f5d4,100:0a0a0f&height=140&section=footer&text=defend.%20attack.%20comply.&fontColor=ffffff&fontSize=22&fontAlignY=72" width="100%" alt="" />
+[![Agendar](https://img.shields.io/badge/📅_AGENDAR_REUNIÓN-00b8a0?style=for-the-badge)](https://www.ttpsec.com/agenda)
+[![Escríbenos](https://img.shields.io/badge/✉️_ESCRÍBENOS-7b2ff7?style=for-the-badge)](mailto:contacto@ttpsec.com)
 
-<sub>🛡️ <strong>TTPSEC SPA</strong> · Santiago, Chile · <code>git commit -m "stay secure"</code></sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/footer-light.svg" />
+  <img src="https://raw.githubusercontent.com/ttpsec/ttpsec/main/assets/footer.svg" width="100%" alt="attack. defend. comply. research." />
+</picture>
+
+<sub>🛡️ <strong>TTPSEC SpA</strong> · Chile</sub>
 
 </div>
