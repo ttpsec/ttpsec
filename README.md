@@ -123,11 +123,11 @@
 
 </div>
 
-<!-- BLOG-POST-LIST:START -->- [OWASP OT Top 10 &lpar;2025&rpar;: diez riesgos, ninguna CVE](https://blog.ttpsec.com/blog/owasp-ot-top-10-2025-diez-riesgos-ninguna-cve/) · 06/12/2026
+<!-- BLOG-POST-LIST:START -->- [Respuesta a incidentes a velocidad de máquina](https://blog.ttpsec.com/blog/respuesta-a-incidentes-a-velocidad-de-maquina/) · 25/12/2026
+- [OWASP OT Top 10 &lpar;2025&rpar;: diez riesgos, ninguna CVE](https://blog.ttpsec.com/blog/owasp-ot-top-10-2025-diez-riesgos-ninguna-cve/) · 06/12/2026
 - [¿Por qué existe el arquitecto de ciberseguridad? Y qué debería saber realmente](https://blog.ttpsec.com/blog/por-que-existe-arquitecto-ciberseguridad-que-debe-saber/) · 15/07/2026
 - [En OT lo más importante es la disponibilidad. ¿Y el safety? Análisis de un fenómeno mal entendido](https://blog.ttpsec.com/blog/disponibilidad-safety-ciberseguridad-ot-fenomeno/) · 14/07/2026
 - [¿El CISO realmente tiene que ser un rol dedicado? Lo que exige la ley en Chile, LATAM, EEUU y Europa](https://blog.ttpsec.com/blog/ciso-rol-dedicado-evidencia-legal-latam-eeuu-europa/) · 11/07/2026
-- [¿Está profundamente errado el foco que los CISOs le dan a la ciberseguridad?](https://blog.ttpsec.com/blog/esta-errado-foco-cisos-ciberseguridad-2026/) · 15/04/2026
 <!-- BLOG-POST-LIST:END -->
 
 También: [Blog del CAIO](https://blogdelcaio.ttpsec.com/) · [PurpleTeam Academy by TTPSEC](https://purpleteamacademy.cl/)
